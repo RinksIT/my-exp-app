@@ -17,7 +17,7 @@ function App() {
 
   return (
     <>
-      <div>Welcome to EXp application</div>
+      <div>Welcome to Exp application</div>
       <CartContext.Provider value={{ cartItems, addToCart, removeFromCart }}>
         <ProductList> </ProductList>
         <Cart> </Cart>
